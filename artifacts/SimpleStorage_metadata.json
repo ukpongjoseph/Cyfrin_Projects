@@ -4,7 +4,21 @@
 	},
 	"language": "Solidity",
 	"output": {
-		"abi": [],
+		"abi": [
+			{
+				"inputs": [],
+				"name": "age",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
 		"devdoc": {
 			"kind": "dev",
 			"methods": {},
@@ -18,7 +32,7 @@
 	},
 	"settings": {
 		"compilationTarget": {
-			".git/Contracts.sol/SimpleStorage.sol": "SimpleStorage"
+			"artifacts/Contracts/SimpleStorage.sol": "SimpleStorage"
 		},
 		"evmVersion": "prague",
 		"libraries": {},
@@ -32,12 +46,12 @@
 		"remappings": []
 	},
 	"sources": {
-		".git/Contracts.sol/SimpleStorage.sol": {
-			"keccak256": "0x7ee03e4bbaee94c8e80fe3bce0e1263a5c7f83c2444d320e903fb71f83f0ec35",
+		"artifacts/Contracts/SimpleStorage.sol": {
+			"keccak256": "0xda860ac09252a9cb5ac84a5d2bd65c942d41192ae74dee3e72745cf681b948e1",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://7d6c856e2c8c698809f8d3a1c92710cf41e18de25bc203d83cbd8081eb8e65c0",
-				"dweb:/ipfs/QmQW6DeUhDLnergXyXUTCLGxhV28cpttszzdpiN1r6aqgw"
+				"bzz-raw://60caef92b45a6cd073a6ec8286d55a8ffe225d81f01b44b57bddfa41a97ee1ae",
+				"dweb:/ipfs/QmYUv2TeCzcDLro9iAxjNswyRqfdkVFRaFut9KDsxGmSRg"
 			]
 		}
 	},
